@@ -1536,42 +1536,6 @@ export default function EngagementInvitationPage() {
             </div>
           </section>
 
-          <section style={{ padding: "28px 20px" }}>
-            <div className="reveal">
-              <h2>Guest Pass</h2>
-              <div className="orn">
-                <svg className="ic">
-                  <use href="#rose" />
-                </svg>
-              </div>
-              <div
-                style={{
-                  display: "inline-block",
-                  padding: "8px 16px",
-                  border: "1px solid var(--gold)",
-                  borderRadius: "10px",
-                  background: "rgba(255,255,255,.65)",
-                  boxShadow:
-                    "inset 0 0 0 3px var(--ivory),inset 0 0 0 4px rgba(214,183,122,.35)",
-                }}
-              >
-                <p
-                  style={{
-                    fontFamily: "var(--caps)",
-                    fontSize: "13px",
-                    letterSpacing: ".2em",
-                    textTransform: "uppercase",
-                    color: "var(--wine)",
-                    fontWeight: 600,
-                    margin: 0,
-                  }}
-                >
-                  invited member = With Family
-                </p>
-              </div>
-            </div>
-          </section>
-
           <section className="alt">
             <div className="reveal">
               <h2>The Celebration Begins In</h2>
